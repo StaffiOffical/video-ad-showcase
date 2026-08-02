@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVA — рекламный ролик, монтаж</title>
+<style>
+  :root{
+    --void:#08090b;
+    --panel:#131417;
+    --white:#f2f3f5;
+    --acid:#c9ff4d;
+    --grey:#77797f;
+    --font-display: 'Arial Black', Impact, sans-serif;
+    --font-body: -apple-system, 'Segoe UI', sans-serif;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{background:var(--void); color:var(--white); font-family:var(--font-body);}
+  .wrap{max-width:1080px; margin:0 auto; padding:0 24px;}
+
+  header{padding:26px 0; display:flex; justify-content:space-between; align-items:center;}
+  .brand{font-family:var(--font-display); letter-spacing:0.02em; font-size:18px;}
+  .tag{font-size:12px; color:var(--grey); letter-spacing:0.1em; text-transform:uppercase;}
+
+  .hero{padding:40px 0 20px;}
+  .hero h1{font-family:var(--font-display); font-size:clamp(34px,7vw,64px); line-height:1; text-transform:uppercase;}
+  .hero h1 span{color:var(--acid);}
+  .meta{display:flex; gap:36px; margin-top:26px; flex-wrap:wrap;}
+  .meta div{font-size:12px; color:var(--grey); text-transform:uppercase; letter-spacing:0.08em;}
+  .meta strong{display:block; color:var(--white); font-size:15px; text-transform:none; margin-top:4px; letter-spacing:0;}
+
+  .player{margin:44px 0; aspect-ratio:16/9; background:
+      linear-gradient(120deg, #1c1e22 25%, transparent 25%) 0 0/40px 40px,
+      linear-gradient(var(--panel), var(--panel));
+    border:1px solid #222; position:relative; display:flex; align-items:center; justify-content:center;}
+  .playbtn{width:74px; height:74px; border-radius:50%; background:var(--acid); display:flex; align-items:center; justify-content:center; cursor:pointer;}
+  .playbtn::after{content:''; border-left:20px solid var(--void); border-top:12px solid transparent; border-bottom:12px solid transparent; margin-left:6px;}
+  .duration{position:absolute; bottom:16px; right:18px; background:rgba(0,0,0,0.6); font-size:12px; padding:4px 10px; letter-spacing:0.04em;}
+
+  .breakdown{padding:30px 0 80px;}
+  .breakdown h2{font-family:var(--font-display); font-size:22px; text-transform:uppercase; margin-bottom:26px;}
+  .steps{display:grid; grid-template-columns:repeat(4,1fr); gap:24px;}
+  .step{border-top:2px solid var(--acid); padding-top:14px;}
+  .step .n{font-size:12px; color:var(--grey);}
+  .step p{font-size:14px; margin-top:8px; color:#cfd0d4;}
+
+  footer{padding:30px 0; border-top:1px solid #1c1e22; font-size:12px; color:var(--grey); display:flex; justify-content:space-between;}
+
+  @media(max-width:760px){ .steps{grid-template-columns:1fr 1fr;} .meta{gap:20px;} }
+  @media(max-width:480px){ .steps{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap" style="display:flex; justify-content:space-between; width:100%; align-items:center;">
+    <div class="brand">NOVA / SNEAKERS</div>
+    <div class="tag">Рекламный ролик</div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Монтаж <span>рекламного</span> ролика для бренда кроссовок</h1>
+    <div class="meta">
+      <div>Хронометраж<strong>4:12</strong></div>
+      <div>Формат<strong>16:9 / 9:16</strong></div>
+      <div>Инструменты<strong>Premiere Pro</strong></div>
+      <div>Срок<strong>3 дня</strong></div>
+    </div>
+
+    <div class="player">
+      <div class="playbtn"></div>
+      <div class="duration">04:12</div>
+    </div>
+  </div>
+</section>
+
+<section class="breakdown">
+  <div class="wrap">
+    <h2>Что было сделано</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="n">01</div>
+        <p>Отбор лучших дублей из 40 минут исходников со съёмочной площадки</p>
+      </div>
+      <div class="step">
+        <div class="n">02</div>
+        <p>Динамичная склейка под ритм трека, синхронизация ударов с движением</p>
+      </div>
+      <div class="step">
+        <div class="n">03</div>
+        <p>Цветокоррекция в едином тёмном контрастном стиле бренда</p>
+      </div>
+      <div class="step">
+        <div class="n">04</div>
+        <p>Экспорт в двух форматах — для YouTube и для сторис/Reels</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" style="display:flex; justify-content:space-between; width:100%;">
+    <span>Кейс монтажа · портфолио</span>
+    <span>2026</span>
+  </div>
+</footer>
+
+</body>
+</html>
